@@ -1,7 +1,3 @@
-Here is a **short and clean version** of the README.md for GitHub:
-
----
-
 # 📟 Java Calculator Using Method Overloading
 
 This project is a simple **console-based calculator** implemented in Java to demonstrate **method overloading**. Users can perform arithmetic operations using different parameter types and combinations.
